@@ -200,19 +200,6 @@ Or:
 
 Follows Clean Layered Architecture principles.
 
----
-
-## 📈 Future Improvements
-
-- Video chunk upload
-- Video transcoding pipeline
-- Caching with Redis
-- Like/Comment system
-- Search with Elasticsearch
-- Rate limiting
-- Microservices architecture
-
----
 
 
-```
+
